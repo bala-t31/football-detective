@@ -7,6 +7,9 @@ import { MODES } from '@/game/engine';
 import { getPlayer, PLAYERS } from '@/data';
 import { toDateKey } from '@/utils/date';
 import { RankCard } from '@/components/RankCard';
+import { ShareImageButton } from '@/components/game/ShareImageButton';
+import { renderPlayerCard } from '@/game/shareCard';
+import { rankFor } from '@/game/progression';
 import { AchievementIcon } from '@/components/ui/AchievementIcon';
 import { MOTION, ease, reveal } from '@/ui/motion';
 
@@ -31,6 +34,27 @@ export function StatsPage() {
     const games = h.filter((g) => g.mode === m);
     return { mode: m, played: games.length, won: games.filter((g) => g.won).length };
   });
+
+  // The mode with the most games, if any.
+  const favourite = byMode.filter((m) => m.played > 0).sort((a, b) => b.played - a.played)[0];
+  const playerCard = () => {
+    const r = rankFor(profile.xp);
+    return renderPlayerCard({
+      rank: r.current.name,
+      progress: r.progress,
+      nextRank: r.next?.name,
+      xp: profile.xp,
+      stats: [
+        { value: String(wins.length), label: 'cases solved' },
+        { value: `${winPct}%`, label: 'win rate' },
+        { value: String(profile.daily.bestStreak), label: 'best day streak' },
+        { value: String(discovered), label: 'players identified' },
+      ],
+      favouriteMode: favourite ? MODES[favourite.mode].name : undefined,
+      trophies: Object.keys(profile.achievements).length,
+      trophiesTotal: ACHIEVEMENTS.length,
+    });
+  };
 
   return (
     <div className="space-y-5">
@@ -62,6 +86,7 @@ export function StatsPage() {
         <div className="space-y-5">
           <motion.div custom={3} variants={rise} initial="hidden" animate="show">
             <RankCard xp={profile.xp} />
+            <ShareImageButton className="mt-3 w-full" label="Share my player card" render={playerCard} />
           </motion.div>
           <motion.section custom={4} variants={rise} initial="hidden" animate="show" className="card p-5">
             <div className="grid grid-cols-2 gap-x-4 gap-y-4">

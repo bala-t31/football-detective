@@ -96,11 +96,13 @@ The app reads three files from the website (`website/data/`) a moment after it o
 |---|---|
 | `version.json` | When `latest` is newer than the installed app, a pop-up offers the download (`notes` are the bullet points). Bump it after a new release. |
 | `announcement.json` | A one-off message. Change `id` to show a new one; each `id` is shown once. `until` stops it after a date. |
-| `content.json` | New or fixed players, extra clubs/nations, and scheduled daily players with a match-day theme (`daily`). Raise `rev` every time. Downloads apply the next time the app opens. |
+| `content.json` | New or fixed players, extra clubs/nations, Guess the XI line-ups (`lineups`, 1.7+), Transfer Fee questions (`transfers`, 1.7+) and scheduled daily players with a match-day theme (`daily`). Raise `rev` every time. Downloads apply the next time the app opens. |
 
-Run `npm run content:check` before pushing `content.json`: it loads the file the way the app does and runs every test on the merged data. A player whose clubs or nation the app doesn't know is ignored by the app, so add those under `clubs` / `nations` in the same file.
+The 1.7 additions are generated from `scripts/content/*.py` (`python3 scripts/content/players_v17.py website/data/content.json`). Run `npm run content:check` before pushing `content.json`: it loads the file the way the app does and runs every test on the merged data. A player whose clubs or nation the app doesn't know is ignored by the app, so add those under `clubs` / `nations` in the same file.
 
 Motion follows `docs/ANIMATION.md`.
+
+Progress lives only on the device. Settings → Your progress saves it as a file or a code (`src/utils/backup.ts`) and restores it on another phone.
 
 ## Website
 

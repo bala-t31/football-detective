@@ -6,6 +6,7 @@ import { ToastProvider } from '@/components/ui/Toast';
 import { AppShell } from '@/components/layout/AppShell';
 import { SettingsModal } from '@/components/SettingsModal';
 import { OnlineNotices } from '@/components/OnlineNotices';
+import { Tutorial } from '@/components/Tutorial';
 import { MOTION, ease, setReducedMotion } from '@/ui/motion';
 import { HomePage } from '@/pages/HomePage';
 import { GamePage } from '@/pages/GamePage';
@@ -66,6 +67,7 @@ function Routes() {
         onOpenAbout={() => navigate({ name: 'about' })}
       />
       <OnlineNotices />
+      <Tutorial firstRun={profile.history.length === 0} />
     </MotionConfig>
   );
 }

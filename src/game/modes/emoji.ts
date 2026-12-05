@@ -67,6 +67,9 @@ const LEAGUE_FLAG: Record<string, string> = {
   'Cameroonian Elite One': '🇨🇲',
   'Botola Pro': '🇲🇦',
   'Mozambican league': '🇲🇿',
+  'Malaysia Super League': '🇲🇾',
+  'Kuwait Premier League': '🇰🇼',
+  'Ghana Premier League': '🇬🇭',
 };
 
 const POSITION_EMOJI: Record<string, string> = { GK: '🧤', CB: '🧱', FB: '↔️', DM: '🛡️', CM: '⚙️', AM: '🪄', W: '💨', ST: '🎯' };

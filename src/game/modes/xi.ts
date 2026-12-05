@@ -1,6 +1,7 @@
 /** Guess the XI: name every starter of a famous line-up. */
 import { LINEUPS, normName, type Lineup, type XiPlayer } from '@/data/lineups';
 import { storage } from '@/utils/storage';
+import '@/data'; // merges online line-ups into LINEUPS
 
 export const XI_POINTS = 25;
 export const XI_FULL_BONUS = 50;

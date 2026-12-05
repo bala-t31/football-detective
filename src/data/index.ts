@@ -10,6 +10,8 @@ import { CLUB_LEAGUE, leagueOf, registerClubs } from './clubs';
 import { NATIONS } from './nations';
 import { TEAMMATE_PUZZLES } from './teammates';
 import { readCachedContent, type ScheduledDay } from './remote';
+import { LINEUPS } from './lineups';
+import { TRANSFERS } from './transfers';
 
 const DIFFICULTY_BY_ORDER = ['easy', 'easy', 'medium', 'medium', 'hard', 'hard', 'hard'] as const;
 
@@ -143,6 +145,24 @@ if (REMOTE?.teammates) {
     const i = TEAMMATE_PUZZLES.findIndex((x) => x.id === t.id);
     if (i >= 0) TEAMMATE_PUZZLES[i] = clean;
     else TEAMMATE_PUZZLES.push(clean);
+  }
+}
+
+// Line-ups and transfer fees from the online content: replace by id or add.
+if (REMOTE?.lineups) {
+  for (const l of REMOTE.lineups) {
+    if (!PLAYER_BY_ID[l.starId]) continue;
+    const i = LINEUPS.findIndex((x) => x.id === l.id);
+    if (i >= 0) LINEUPS[i] = l;
+    else LINEUPS.push(l);
+  }
+}
+if (REMOTE?.transfers) {
+  for (const t of REMOTE.transfers) {
+    if (!PLAYER_BY_ID[t.playerId]) continue;
+    const i = TRANSFERS.findIndex((x) => x.playerId === t.playerId);
+    if (i >= 0) TRANSFERS[i] = t;
+    else TRANSFERS.push(t);
   }
 }
 

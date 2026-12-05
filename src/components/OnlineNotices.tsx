@@ -6,6 +6,8 @@ import { useToast } from '@/components/ui/Toast';
 import { isNative } from '@/utils/native';
 import { openExternal } from '@/utils/external';
 import { toDateKey } from '@/utils/date';
+import { storage } from '@/utils/storage';
+import { TUTORIAL_KEY } from '@/components/Tutorial';
 import {
   checkForUpdate,
   getAnnouncement,
@@ -34,9 +36,11 @@ export function OnlineNotices() {
         getAnnouncement(toDateKey()),
       ]);
       if (cancelled) return;
-      if (upd) setUpdate(upd);
-      else if (ann) setNews(ann);
-      if (content.updated && content.newPlayers > 0) {
+      // A brand-new player sees the tutorial first; pop-ups wait for the next launch.
+      const seenTutorial = storage.get<boolean>(TUTORIAL_KEY, false);
+      if (seenTutorial && upd) setUpdate(upd);
+      else if (seenTutorial && ann) setNews(ann);
+      if (seenTutorial && content.updated && content.newPlayers > 0) {
         toast(`${content.newPlayers} new player${content.newPlayers === 1 ? '' : 's'} downloaded. They join next time you open the game`, 'success');
       }
     }, 1500);

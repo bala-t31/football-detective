@@ -26,7 +26,17 @@
   if (!FD || !root) return;
 
   const count = document.querySelector('[data-count]');
-  if (count) count.textContent = String(FD.PLAYERS.length);
+  if (count) {
+    count.textContent = String(FD.PLAYERS.length);
+    // Players added online since the last app build count too.
+    fetch('/data/content.json', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((c) => {
+        const extra = (c && Array.isArray(c.players) ? c.players : []).filter((p) => p && !FD.getPlayer(p.id)).length;
+        if (extra) count.textContent = String(FD.PLAYERS.length + extra);
+      })
+      .catch(() => {});
+  }
 
   const MYSTERIES = ['thierry-henry', 'luka-modric', 'mohamed-salah', 'zlatan-ibrahimovic', 'kevin-de-bruyne', 'andrea-pirlo', 'ronaldinho', 'didier-drogba', 'heung-min-son', 'virgil-van-dijk'];
   const MAX = 6;

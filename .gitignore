@@ -3,3 +3,4 @@ dist
 *.tsbuildinfo
 *.timestamp-*.mjs
 .DS_Store
+__pycache__/

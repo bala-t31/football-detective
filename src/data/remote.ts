@@ -10,6 +10,8 @@
 import type { RawPlayer } from '@/types';
 import type { NationInfo } from './nations';
 import type { TeammatePuzzle } from './teammates';
+import type { Lineup } from './lineups';
+import type { Transfer } from './transfers';
 
 export interface ScheduledDay {
   playerId: string;
@@ -33,6 +35,10 @@ export interface RemoteContent {
   teammates?: TeammatePuzzle[];
   /** Date (YYYY-MM-DD) → the daily mystery for that day. */
   daily?: Record<string, ScheduledDay>;
+  /** Extra or corrected Guess the XI line-ups (same id replaces a built-in one). */
+  lineups?: Lineup[];
+  /** Extra or corrected Transfer Fee entries (same player id replaces a built-in one). */
+  transfers?: Transfer[];
 }
 
 export const CONTENT_CACHE_KEY = 'football-detective:content.v1';
@@ -92,7 +98,31 @@ export function sanitizeContent(raw: unknown): RemoteContent | null {
       Object.entries(raw.daily).filter(([d, v]) => /^\d{4}-\d{2}-\d{2}$/.test(d) && isObj(v) && isStr(v.playerId) && (v.theme === undefined || isStr(v.theme))),
     ) as Record<string, ScheduledDay>;
   }
+  if (Array.isArray(raw.lineups)) out.lineups = raw.lineups.filter(isValidLineup);
+  if (Array.isArray(raw.transfers)) out.transfers = raw.transfers.filter(isValidTransfer);
   return out;
+}
+
+function isValidLineup(l: unknown): l is Lineup {
+  if (!isObj(l)) return false;
+  if (!(isStr(l.id) && isStr(l.team) && isStr(l.match) && typeof l.year === 'number' && isStr(l.formation) && isStr(l.starId))) return false;
+  if (!Array.isArray(l.rows) || l.rows.length < 3) return false;
+  let count = 0;
+  for (const row of l.rows) {
+    if (!Array.isArray(row) || row.length === 0) return false;
+    for (const p of row) {
+      if (!isObj(p) || !isStr(p.name) || !isStrArr(p.accept) || p.accept.length === 0) return false;
+      count++;
+    }
+  }
+  return count === 11 && (l.rows[0] as unknown[]).length === 1;
+}
+
+function isValidTransfer(t: unknown): t is Transfer {
+  return (
+    isObj(t) && isStr(t.playerId) && isStr(t.from) && isStr(t.to) && typeof t.year === 'number' &&
+    typeof t.fee === 'number' && t.fee > 0 && (t.cur === '€' || t.cur === '£')
+  );
 }
 
 export function compareVersions(a: string, b: string): number {

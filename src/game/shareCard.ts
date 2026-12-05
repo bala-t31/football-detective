@@ -304,3 +304,123 @@ export async function renderShareCard(data: ShareCardData): Promise<Blob> {
     canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('Could not create image'))), 'image/png');
   });
 }
+
+// ─── Player card ────────────────────────────────────────────────────
+
+export interface PlayerCardData {
+  rank: string;
+  /** 0–1 towards the next rank, and its name (none at the top rank). */
+  progress: number;
+  nextRank?: string;
+  xp: number;
+  stats: { value: string; label: string }[];
+  favouriteMode?: string;
+  trophies: number;
+  trophiesTotal: number;
+}
+
+/** "My ball knowledge" card: rank, XP and a few numbers, sized for Instagram Stories. */
+export async function renderPlayerCard(data: PlayerCardData): Promise<Blob> {
+  await ensureFonts();
+  const canvas = document.createElement('canvas');
+  canvas.width = W;
+  canvas.height = H;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) throw new Error('Canvas unavailable');
+  ctx.textBaseline = 'alphabetic';
+  drawBackground(ctx);
+
+  try {
+    const logo = await loadImage(`data:image/svg+xml;charset=utf-8,${encodeURIComponent(LOGO_SVG)}`);
+    ctx.drawImage(logo, 96, 150, 124, 124);
+  } catch {
+    /* fine without the mark */
+  }
+  ctx.fillStyle = INK;
+  ctx.font = `700 54px ${DISPLAY}`;
+  ctx.fillText('Football Detective', 248, 228);
+
+  // Rank
+  ctx.fillStyle = MINT;
+  ctx.font = `600 44px ${SANS}`;
+  ctx.fillText('My ball knowledge', 96, 440);
+  ctx.fillStyle = INK;
+  const rs = fitText(ctx, data.rank, 800, 124, DISPLAY, W - 192);
+  ctx.font = `800 ${rs}px ${DISPLAY}`;
+  ctx.fillText(data.rank, 92, 440 + rs + 10);
+
+  // XP panel with progress to the next rank
+  const py = 640;
+  const ph = 360;
+  glassPanel(ctx, 72, py, W - 144, ph);
+  const xpText = data.xp.toLocaleString('en-US');
+  ctx.font = `800 190px ${DISPLAY}`;
+  const xw = ctx.measureText(xpText).width;
+  ctx.font = `700 64px ${DISPLAY}`;
+  const uw = ctx.measureText('XP').width;
+  const sx = (W - (xw + 22 + uw)) / 2;
+  ctx.fillStyle = INK;
+  ctx.font = `800 190px ${DISPLAY}`;
+  ctx.fillText(xpText, sx, py + 215);
+  ctx.fillStyle = MINT;
+  ctx.font = `700 64px ${DISPLAY}`;
+  ctx.fillText('XP', sx + xw + 22, py + 215);
+  const bx = 150;
+  const bw = W - 300;
+  const by = py + 262;
+  roundRect(ctx, bx, by, bw, 18, 9);
+  ctx.fillStyle = 'rgba(255,255,255,0.12)';
+  ctx.fill();
+  if (data.progress > 0) {
+    roundRect(ctx, bx, by, Math.max(18, bw * Math.min(1, data.progress)), 18, 9);
+    ctx.fillStyle = MINT;
+    ctx.fill();
+  }
+  ctx.fillStyle = MUTED;
+  ctx.font = `500 36px ${SANS}`;
+  ctx.textAlign = 'center';
+  ctx.fillText(data.nextRank ? `Next: ${data.nextRank}` : 'Top rank reached', W / 2, by + 72);
+  ctx.textAlign = 'left';
+
+  // Stat tiles, two by two
+  const tiles = data.stats.slice(0, 4);
+  const gx = 72;
+  const gw = (W - 144 - 28) / 2;
+  const gh = 168;
+  let gy = py + ph + 40;
+  tiles.forEach((s, i) => {
+    const x = gx + (i % 2) * (gw + 28);
+    const y = gy + Math.floor(i / 2) * (gh + 24);
+    roundRect(ctx, x, y, gw, gh, 40);
+    ctx.fillStyle = 'rgba(255,255,255,0.06)';
+    ctx.fill();
+    ctx.fillStyle = INK;
+    const vs = fitText(ctx, s.value, 800, 88, DISPLAY, gw - 80);
+    ctx.font = `800 ${vs}px ${DISPLAY}`;
+    ctx.fillText(s.value, x + 40, y + 96);
+    ctx.fillStyle = MUTED;
+    ctx.font = `500 34px ${SANS}`;
+    ctx.fillText(s.label, x + 40, y + 140);
+  });
+  gy += 2 * (gh + 24);
+
+  ctx.textAlign = 'center';
+  ctx.fillStyle = MUTED;
+  ctx.font = `500 38px ${SANS}`;
+  const extra = [`🏆 ${data.trophies} of ${data.trophiesTotal} trophies`, data.favouriteMode ? `Favourite: ${data.favouriteMode}` : ''].filter(Boolean).join('   ·   ');
+  ctx.fillText(extra, W / 2, gy + 44);
+
+  // Footer
+  ctx.fillStyle = INK;
+  ctx.font = `700 58px ${DISPLAY}`;
+  ctx.fillText('What’s your ball knowledge?', W / 2, H - 330);
+  ctx.fillStyle = MUTED;
+  ctx.font = `500 36px ${SANS}`;
+  ctx.fillText('Play free at football-detective.netlify.app', W / 2, H - 170);
+  ctx.fillStyle = 'rgba(226, 244, 235, 0.42)';
+  ctx.font = `500 32px ${SANS}`;
+  ctx.fillText(`by @${DEVELOPER.handle}`, W / 2, H - 120);
+  ctx.textAlign = 'left';
+
+  return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('No image'))), 'image/png'));
+}

@@ -9,6 +9,8 @@ import { LogoMark } from '@/components/layout/Logo';
 import developerPhoto from '@/assets/developer.webp';
 import { FeedbackSheet } from '@/components/FeedbackSheet';
 import { reveal } from '@/ui/motion';
+import { openTutorial } from '@/components/Tutorial';
+import { PlayCircle } from 'lucide-react';
 
 const rise = reveal;
 
@@ -107,6 +109,9 @@ export function AboutPage() {
             </li>
           ))}
         </ol>
+        <Button className="mt-5 w-full" icon={<PlayCircle size={17} />} onClick={openTutorial}>
+          Show the quick tutorial
+        </Button>
         <div className="mt-5 rounded-[20px] bg-white/[0.04] px-4 py-3.5 text-[13.5px] leading-relaxed text-ink-muted">
           A solve is worth {SCORING.base} XP. Each wrong guess costs {SCORING.wrongGuess} and each extra clue {SCORING.extraClue}. Solving on
           your first guess adds {SCORING.firstGuessBonus}, and solving without extra clues adds {SCORING.noHintBonus}. Hardcore pays 1.5×

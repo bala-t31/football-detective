@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ChevronRight, Info, RotateCcw, Smartphone, Volume2, Wind } from 'lucide-react';
+import { ChevronRight, DatabaseBackup, Info, RotateCcw, Smartphone, Upload, Volume2, Wind } from 'lucide-react';
+import { BackupModal, RestoreModal } from '@/components/BackupPanels';
 import { haptic, hapticsSupported } from '@/utils/haptics';
 import { play } from '@/utils/sound';
 import { useProfile } from '@/hooks/useProfile';
@@ -23,11 +24,12 @@ export function SettingsModal({
 }) {
   const { profile, updateSettings, resetProgress } = useProfile();
   const [confirm, setConfirm] = useState(false);
+  const [panel, setPanel] = useState<'backup' | 'restore' | null>(null);
   const toast = useToast();
 
   return (
     <>
-      <Modal open={open && !confirm} onClose={onClose} title="Settings">
+      <Modal open={open && !confirm && !panel} onClose={onClose} title="Settings">
         <div className="space-y-2">
           <Toggle
             icon={<Volume2 size={16} />}
@@ -60,7 +62,20 @@ export function SettingsModal({
           />
         </div>
 
-        <div className="mt-5 rounded-[20px] border border-bad/20 bg-bad/[0.06] p-4">
+        <div className="mt-5 rounded-[20px] border border-white/[0.08] bg-white/[0.05] p-4">
+          <div className="text-[15px] font-semibold text-ink">Your progress</div>
+          <p className="mt-1 text-[13.5px] text-ink-muted">Back up before changing phones or reinstalling, then restore it there.</p>
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            <Button size="sm" icon={<DatabaseBackup size={14} />} onClick={() => setPanel('backup')}>
+              Back up
+            </Button>
+            <Button size="sm" icon={<Upload size={14} />} onClick={() => setPanel('restore')}>
+              Restore
+            </Button>
+          </div>
+        </div>
+
+        <div className="mt-3 rounded-[20px] border border-bad/20 bg-bad/[0.06] p-4">
           <div className="text-[15px] font-semibold text-ink">Reset game progress</div>
           <p className="mt-1 text-[13.5px] text-ink-muted">Deletes XP, streaks, achievements, history and discovered players on this device.</p>
           <Button variant="danger" size="sm" className="mt-3" icon={<RotateCcw size={14} />} onClick={() => setConfirm(true)}>
@@ -88,6 +103,9 @@ export function SettingsModal({
           <p className="mt-4 text-[13.5px] text-warn">This device isn’t letting the game save. Progress will be lost when you close it.</p>
         )}
       </Modal>
+
+      <BackupModal open={open && panel === 'backup'} onClose={() => setPanel(null)} />
+      <RestoreModal open={open && panel === 'restore'} onClose={() => setPanel(null)} currentXp={profile.xp} />
 
       <Modal
         open={open && confirm}

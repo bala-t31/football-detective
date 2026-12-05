@@ -1,20 +1,3403 @@
 {
-  "rev": 1,
-  "minApp": "1.6",
-  "players": [],
-  "daily": {
-    "2026-11-24": { "playerId": "pierre-emerick-aubameyang", "theme": "Champions League night: Arsenal vs Dortmund" },
-    "2026-11-28": { "playerId": "emmanuel-adebayor", "theme": "Big game: Arsenal vs Man City" },
-    "2026-12-05": { "playerId": "sol-campbell", "theme": "North London derby weekend" },
-    "2026-12-08": { "playerId": "yaya-toure", "theme": "Champions League: Barcelona vs Man City" },
-    "2026-12-12": { "playerId": "frank-lampard", "theme": "Big game: Man City vs Chelsea" },
-    "2026-12-13": { "playerId": "francesco-totti", "theme": "Rome derby day: Lazio vs Roma" },
-    "2026-12-19": { "playerId": "robin-van-persie", "theme": "Big game: Arsenal vs Man Utd" },
-    "2026-12-25": { "playerId": "ronaldinho", "theme": "Merry Christmas! A festive legend" },
-    "2026-12-26": { "playerId": "steven-gerrard", "theme": "Boxing Day football" },
-    "2027-01-01": { "playerId": "zinedine-zidane", "theme": "Happy New Year! The first case of 2027" },
-    "2027-01-10": { "playerId": "zlatan-ibrahimovic", "theme": "Derby d'Italia weekend: Inter vs Juventus" },
-    "2027-01-20": { "playerId": "bastian-schweinsteiger", "theme": "Champions League: Man Utd vs Bayern" },
-    "2027-01-27": { "playerId": "cesc-fabregas", "theme": "Champions League: Barcelona vs Como" }
+ "rev": 2,
+ "minApp": "1.6",
+ "players": [
+  {
+   "id": "olivier-giroud",
+   "name": "Olivier Giroud",
+   "nationality": "France",
+   "position": "ST",
+   "from": 2005,
+   "to": null,
+   "careerClubs": [
+    "Grenoble",
+    "Istres",
+    "Tours",
+    "Montpellier",
+    "Arsenal",
+    "Chelsea",
+    "AC Milan",
+    "Los Angeles FC",
+    "Lille"
+   ],
+   "difficulty": "easy",
+   "honours": [
+    "Won the 2018 World Cup with France."
+   ],
+   "clues": [
+    [
+     "position",
+     "A tall target-man striker, strong in the air."
+    ],
+    [
+     "nationality",
+     "Represented France at international level."
+    ],
+    [
+     "record",
+     "Became his country's all-time top scorer in 2023."
+    ],
+    [
+     "milestone",
+     "Won the Puskás Award for a scorpion kick against Crystal Palace."
+    ]
+   ],
+   "worldCupWinner": true
+  },
+  {
+   "id": "james-rodriguez",
+   "name": "James Rodríguez",
+   "nationality": "Colombia",
+   "position": "AM",
+   "from": 2006,
+   "to": null,
+   "careerClubs": [
+    "Envigado",
+    "Banfield",
+    "Porto",
+    "Monaco",
+    "Real Madrid",
+    "Bayern Munich",
+    "Real Madrid",
+    "Everton",
+    "Al-Rayyan",
+    "Olympiacos",
+    "São Paulo",
+    "Rayo Vallecano",
+    "León",
+    "Minnesota United",
+    "Atlético Nacional"
+   ],
+   "difficulty": "easy",
+   "honours": [
+    "Won the 2016 and 2017 Champions League with Real Madrid."
+   ],
+   "clues": [
+    [
+     "position",
+     "A left-footed playmaker with a fierce shot."
+    ],
+    [
+     "nationality",
+     "Represented Colombia at international level."
+    ],
+    [
+     "awards",
+     "Won the Golden Boot at the 2014 World Cup."
+    ],
+    [
+     "milestone",
+     "Scored a chest-and-volley goal against Uruguay that won the Puskás Award."
+    ]
+   ],
+   "aka": [
+    "James"
+   ]
+  },
+  {
+   "id": "thiago-silva",
+   "name": "Thiago Silva",
+   "nationality": "Brazil",
+   "position": "CB",
+   "from": 2004,
+   "to": null,
+   "careerClubs": [
+    "Juventude",
+    "Porto",
+    "Dynamo Moscow",
+    "Fluminense",
+    "AC Milan",
+    "Paris Saint-Germain",
+    "Chelsea",
+    "Fluminense",
+    "Porto"
+   ],
+   "difficulty": "easy",
+   "honours": [
+    "Won the 2021 Champions League with Chelsea."
+   ],
+   "clues": [
+    [
+     "position",
+     "A composed, elegant centre-back."
+    ],
+    [
+     "nationality",
+     "Represented Brazil at international level."
+    ],
+    [
+     "milestone",
+     "Nearly died from tuberculosis early in his career in Russia."
+    ],
+    [
+     "clubs",
+     "Captained PSG for years and won the Champions League in his late thirties in London."
+    ]
+   ]
+  },
+  {
+   "id": "javier-hernandez",
+   "name": "Javier Hernández",
+   "nationality": "Mexico",
+   "position": "ST",
+   "from": 2006,
+   "to": null,
+   "careerClubs": [
+    "Guadalajara",
+    "Manchester United",
+    "Real Madrid",
+    "Bayer Leverkusen",
+    "West Ham United",
+    "Sevilla",
+    "LA Galaxy",
+    "Guadalajara",
+    "Atlético Dallas"
+   ],
+   "difficulty": "easy",
+   "honours": [
+    "Won the 2011 and 2013 Premier League with Manchester United."
+   ],
+   "clues": [
+    [
+     "position",
+     "A fox-in-the-box striker who lived on the shoulder of defenders."
+    ],
+    [
+     "nationality",
+     "Represented Mexico at international level."
+    ],
+    [
+     "record",
+     "His country's all-time top scorer."
+    ],
+    [
+     "milestone",
+     "Known by a nickname meaning 'little pea'."
+    ]
+   ],
+   "aka": [
+    "Chicharito"
+   ]
+  },
+  {
+   "id": "radamel-falcao",
+   "name": "Radamel Falcao",
+   "nationality": "Colombia",
+   "position": "ST",
+   "from": 2005,
+   "to": null,
+   "careerClubs": [
+    "River Plate",
+    "Porto",
+    "Atlético Madrid",
+    "Monaco",
+    "Manchester United",
+    "Chelsea",
+    "Monaco",
+    "Galatasaray",
+    "Rayo Vallecano",
+    "Millonarios"
+   ],
+   "difficulty": "easy",
+   "honours": [
+    "Won the Europa League in 2011 with Porto and 2012 with Atlético Madrid."
+   ],
+   "clues": [
+    [
+     "position",
+     "A predatory, acrobatic centre-forward."
+    ],
+    [
+     "nationality",
+     "Represented Colombia at international level."
+    ],
+    [
+     "record",
+     "Scored 17 goals in a single Europa League season."
+    ],
+    [
+     "milestone",
+     "Nicknamed 'El Tigre'; a knee injury kept him out of the 2014 World Cup."
+    ]
+   ],
+   "aka": [
+    "Falcao",
+    "El Tigre"
+   ]
+  },
+  {
+   "id": "david-seaman",
+   "name": "David Seaman",
+   "nationality": "England",
+   "position": "GK",
+   "from": 1982,
+   "to": 2004,
+   "careerClubs": [
+    "Peterborough United",
+    "Birmingham City",
+    "Queens Park Rangers",
+    "Arsenal",
+    "Manchester City"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the Premier League and FA Cup double in 1998 and 2002 with Arsenal."
+   ],
+   "clues": [
+    [
+     "position",
+     "A goalkeeper famous for his ponytail and moustache."
+    ],
+    [
+     "nationality",
+     "Represented England at international level."
+    ],
+    [
+     "milestone",
+     "Was lobbed from near halfway by Nayim in the 1995 Cup Winners' Cup final."
+    ],
+    [
+     "clubs",
+     "Spent 13 years in north London after joining from QPR in 1990."
+    ]
+   ],
+   "aka": [
+    "Safe Hands"
+   ]
+  },
+  {
+   "id": "jaap-stam",
+   "name": "Jaap Stam",
+   "nationality": "Netherlands",
+   "position": "CB",
+   "from": 1992,
+   "to": 2007,
+   "careerClubs": [
+    "PEC Zwolle",
+    "Cambuur",
+    "Willem II",
+    "PSV Eindhoven",
+    "Manchester United",
+    "Lazio",
+    "AC Milan",
+    "Ajax"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the treble with Manchester United in 1999."
+   ],
+   "clues": [
+    [
+     "position",
+     "A towering, powerful centre-back."
+    ],
+    [
+     "nationality",
+     "Represented the Netherlands at international level."
+    ],
+    [
+     "transfer",
+     "Became the world's most expensive defender when he moved to England in 1998."
+    ],
+    [
+     "milestone",
+     "Was sold to Lazio soon after his autobiography caused a storm."
+    ]
+   ]
+  },
+  {
+   "id": "marc-overmars",
+   "name": "Marc Overmars",
+   "nationality": "Netherlands",
+   "position": "W",
+   "from": 1990,
+   "to": 2009,
+   "careerClubs": [
+    "Go Ahead Eagles",
+    "Willem II",
+    "Ajax",
+    "Arsenal",
+    "Barcelona",
+    "Go Ahead Eagles"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 1995 Champions League with Ajax.",
+    "Won the 1998 double with Arsenal."
+   ],
+   "clues": [
+    [
+     "position",
+     "A lightning-quick winger."
+    ],
+    [
+     "nationality",
+     "Represented the Netherlands at international level."
+    ],
+    [
+     "milestone",
+     "Scored the goal at Old Trafford that swung the 1997-98 title race."
+    ],
+    [
+     "transfer",
+     "Moved from London to Barcelona in 2000 for a Dutch record fee."
+    ]
+   ]
+  },
+  {
+   "id": "sami-khedira",
+   "name": "Sami Khedira",
+   "nationality": "Germany",
+   "position": "CM",
+   "from": 2006,
+   "to": 2021,
+   "careerClubs": [
+    "VfB Stuttgart",
+    "Real Madrid",
+    "Juventus",
+    "Hertha BSC"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 2014 World Cup with Germany.",
+    "Won the 2014 Champions League with Real Madrid."
+   ],
+   "clues": [
+    [
+     "position",
+     "A box-to-box midfielder known for his engine."
+    ],
+    [
+     "nationality",
+     "Represented Germany at international level."
+    ],
+    [
+     "milestone",
+     "Was injured in the warm-up before the 2014 World Cup final."
+    ],
+    [
+     "clubs",
+     "Won the league in Germany, Spain and Italy."
+    ]
+   ],
+   "worldCupWinner": true
+  },
+  {
+   "id": "leonardo-bonucci",
+   "name": "Leonardo Bonucci",
+   "nationality": "Italy",
+   "position": "CB",
+   "from": 2005,
+   "to": 2024,
+   "careerClubs": [
+    "Inter Milan",
+    "Treviso",
+    "Pisa",
+    "Bari",
+    "Juventus",
+    "AC Milan",
+    "Juventus",
+    "Union Berlin",
+    "Fenerbahçe"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won Euro 2020 with Italy.",
+    "Won eight Serie A titles with Juventus."
+   ],
+   "clues": [
+    [
+     "position",
+     "A ball-playing centre-back with long-range passing."
+    ],
+    [
+     "nationality",
+     "Represented Italy at international level."
+    ],
+    [
+     "international",
+     "Scored the equaliser in the Euro 2020 final at Wembley."
+    ],
+    [
+     "transfer",
+     "Shocked fans by leaving Turin for Milan in 2017, then returned a year later."
+    ]
+   ]
+  },
+  {
+   "id": "luca-toni",
+   "name": "Luca Toni",
+   "nationality": "Italy",
+   "position": "ST",
+   "from": 1994,
+   "to": 2016,
+   "careerClubs": [
+    "Modena",
+    "Empoli",
+    "Fiorenzuola",
+    "Lodigiani",
+    "Treviso",
+    "Vicenza",
+    "Brescia",
+    "Palermo",
+    "Fiorentina",
+    "Bayern Munich",
+    "Roma",
+    "Genoa",
+    "Juventus",
+    "Al-Nasr",
+    "Fiorentina",
+    "Hellas Verona"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 2006 World Cup with Italy."
+   ],
+   "clues": [
+    [
+     "position",
+     "A tall centre-forward who celebrated by twisting his hand by his ear."
+    ],
+    [
+     "nationality",
+     "Represented Italy at international level."
+    ],
+    [
+     "awards",
+     "Won the European Golden Shoe with 31 league goals in 2006."
+    ],
+    [
+     "record",
+     "Was Serie A's joint top scorer at 38."
+    ]
+   ],
+   "worldCupWinner": true
+  },
+  {
+   "id": "garrincha",
+   "name": "Garrincha",
+   "nationality": "Brazil",
+   "position": "W",
+   "from": 1953,
+   "to": 1972,
+   "careerClubs": [
+    "Botafogo",
+    "Corinthians",
+    "Atlético Junior",
+    "Flamengo",
+    "Olaria"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 1958 and 1962 World Cups with Brazil."
+   ],
+   "clues": [
+    [
+     "position",
+     "A dribbling right winger with unforgettable feints."
+    ],
+    [
+     "nationality",
+     "Represented Brazil at international level."
+    ],
+    [
+     "milestone",
+     "Was born with legs that curved in different directions."
+    ],
+    [
+     "awards",
+     "Was the star of the 1962 World Cup with Pelé injured."
+    ]
+   ],
+   "aka": [
+    "Mané Garrincha"
+   ],
+   "worldCupWinner": true
+  },
+  {
+   "id": "juan-sebastian-veron",
+   "name": "Juan Sebastián Verón",
+   "nationality": "Argentina",
+   "position": "CM",
+   "from": 1994,
+   "to": 2017,
+   "careerClubs": [
+    "Estudiantes",
+    "Boca Juniors",
+    "Sampdoria",
+    "Parma",
+    "Lazio",
+    "Manchester United",
+    "Chelsea",
+    "Inter Milan",
+    "Estudiantes"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won Serie A with Lazio in 2000.",
+    "Won the 2009 Copa Libertadores with Estudiantes."
+   ],
+   "clues": [
+    [
+     "position",
+     "A shaven-headed playmaker with a wide passing range."
+    ],
+    [
+     "nationality",
+     "Represented Argentina at international level."
+    ],
+    [
+     "milestone",
+     "Nicknamed 'La Brujita' (the little witch), after his father."
+    ],
+    [
+     "transfer",
+     "Joined Manchester United in 2001 for a British record fee."
+    ]
+   ],
+   "aka": [
+    "Veron",
+    "La Brujita"
+   ]
+  },
+  {
+   "id": "pablo-aimar",
+   "name": "Pablo Aimar",
+   "nationality": "Argentina",
+   "position": "AM",
+   "from": 1996,
+   "to": 2015,
+   "careerClubs": [
+    "River Plate",
+    "Valencia",
+    "Real Zaragoza",
+    "Benfica",
+    "Johor Darul Ta'zim",
+    "River Plate"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won La Liga with Valencia in 2002 and 2004."
+   ],
+   "clues": [
+    [
+     "position",
+     "A slight, gifted number 10."
+    ],
+    [
+     "nationality",
+     "Represented Argentina at international level."
+    ],
+    [
+     "milestone",
+     "Was Lionel Messi's childhood idol."
+    ],
+    [
+     "clubs",
+     "Played in two Champions League finals with Valencia."
+    ]
+   ]
+  },
+  {
+   "id": "fabien-barthez",
+   "name": "Fabien Barthez",
+   "nationality": "France",
+   "position": "GK",
+   "from": 1990,
+   "to": 2007,
+   "careerClubs": [
+    "Toulouse",
+    "Marseille",
+    "Monaco",
+    "Manchester United",
+    "Marseille",
+    "Nantes"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 1998 World Cup and Euro 2000 with France.",
+    "Won the 1993 Champions League with Marseille."
+   ],
+   "clues": [
+    [
+     "position",
+     "An eccentric goalkeeper who loved to leave his box."
+    ],
+    [
+     "nationality",
+     "Represented France at international level."
+    ],
+    [
+     "milestone",
+     "A teammate kissed his bald head before every game at the 1998 World Cup."
+    ],
+    [
+     "clubs",
+     "Won the European Cup at 21."
+    ]
+   ],
+   "worldCupWinner": true
+  },
+  {
+   "id": "samir-nasri",
+   "name": "Samir Nasri",
+   "nationality": "France",
+   "position": "AM",
+   "from": 2004,
+   "to": 2021,
+   "careerClubs": [
+    "Marseille",
+    "Arsenal",
+    "Manchester City",
+    "Sevilla",
+    "Antalyaspor",
+    "West Ham United",
+    "Anderlecht"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the Premier League with Manchester City in 2012 and 2014."
+   ],
+   "clues": [
+    [
+     "position",
+     "A technically gifted attacking midfielder."
+    ],
+    [
+     "nationality",
+     "Represented France at international level."
+    ],
+    [
+     "milestone",
+     "Was hailed as 'the new Zidane' as a teenager in Marseille."
+    ],
+    [
+     "transfer",
+     "Left Arsenal for Manchester City in 2011."
+    ]
+   ]
+  },
+  {
+   "id": "john-obi-mikel",
+   "name": "John Obi Mikel",
+   "nationality": "Nigeria",
+   "position": "DM",
+   "from": 2004,
+   "to": 2022,
+   "careerClubs": [
+    "Lyn",
+    "Chelsea",
+    "Tianjin TEDA",
+    "Middlesbrough",
+    "Trabzonspor",
+    "Stoke City",
+    "Kuwait SC"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 2012 Champions League with Chelsea.",
+    "Won the 2013 Africa Cup of Nations with Nigeria."
+   ],
+   "clues": [
+    [
+     "position",
+     "A holding midfielder who rarely scored."
+    ],
+    [
+     "nationality",
+     "Represented Nigeria at international level."
+    ],
+    [
+     "transfer",
+     "Two Premier League giants both claimed to have signed him as a teenager."
+    ],
+    [
+     "clubs",
+     "Spent 11 years at Stamford Bridge."
+    ]
+   ],
+   "aka": [
+    "Mikel",
+    "Obi Mikel"
+   ]
+  },
+  {
+   "id": "asamoah-gyan",
+   "name": "Asamoah Gyan",
+   "nationality": "Ghana",
+   "position": "ST",
+   "from": 2003,
+   "to": 2023,
+   "careerClubs": [
+    "Liberty Professionals",
+    "Udinese",
+    "Modena",
+    "Rennes",
+    "Sunderland",
+    "Al Ain",
+    "Shanghai SIPG",
+    "Al-Ahli",
+    "Kayserispor",
+    "NorthEast United",
+    "Legon Cities"
+   ],
+   "difficulty": "medium",
+   "honours": [],
+   "clues": [
+    [
+     "position",
+     "A powerful striker with a trademark dance celebration."
+    ],
+    [
+     "nationality",
+     "Represented Ghana at international level."
+    ],
+    [
+     "record",
+     "His country's all-time top scorer."
+    ],
+    [
+     "international",
+     "Missed a last-minute penalty against Uruguay at the 2010 World Cup."
+    ]
+   ]
+  },
+  {
+   "id": "landon-donovan",
+   "name": "Landon Donovan",
+   "nationality": "USA",
+   "position": "AM",
+   "from": 1999,
+   "to": 2018,
+   "careerClubs": [
+    "Bayer Leverkusen",
+    "San Jose Earthquakes",
+    "LA Galaxy",
+    "Bayern Munich",
+    "Everton",
+    "León"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won six MLS Cups."
+   ],
+   "clues": [
+    [
+     "position",
+     "A quick attacker who could play wide or up front."
+    ],
+    [
+     "nationality",
+     "Represented the United States at international level."
+    ],
+    [
+     "international",
+     "Scored a stoppage-time winner against Algeria at the 2010 World Cup."
+    ],
+    [
+     "clubs",
+     "Had two loan spells at Goodison Park."
+    ]
+   ],
+   "secondaryPositions": [
+    "W",
+    "ST"
+   ]
+  },
+  {
+   "id": "laurent-blanc",
+   "name": "Laurent Blanc",
+   "nationality": "France",
+   "position": "CB",
+   "from": 1983,
+   "to": 2003,
+   "careerClubs": [
+    "Montpellier",
+    "Napoli",
+    "Nîmes",
+    "Saint-Étienne",
+    "Auxerre",
+    "Barcelona",
+    "Marseille",
+    "Inter Milan",
+    "Manchester United"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won Euro 2000 with France."
+   ],
+   "clues": [
+    [
+     "position",
+     "A cultured centre-back who started out in midfield."
+    ],
+    [
+     "nationality",
+     "Represented France at international level."
+    ],
+    [
+     "international",
+     "Scored the first golden goal in World Cup history, in 1998."
+    ],
+    [
+     "milestone",
+     "Missed the 1998 World Cup final through suspension."
+    ]
+   ],
+   "worldCupWinner": true
+  },
+  {
+   "id": "youri-djorkaeff",
+   "name": "Youri Djorkaeff",
+   "nationality": "France",
+   "position": "AM",
+   "from": 1984,
+   "to": 2006,
+   "careerClubs": [
+    "Grenoble",
+    "Strasbourg",
+    "Monaco",
+    "Paris Saint-Germain",
+    "Inter Milan",
+    "Kaiserslautern",
+    "Bolton Wanderers",
+    "Blackburn Rovers",
+    "MetroStars"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 1998 World Cup and Euro 2000 with France."
+   ],
+   "clues": [
+    [
+     "position",
+     "A creative second striker nicknamed 'The Snake'."
+    ],
+    [
+     "nationality",
+     "Represented France at international level."
+    ],
+    [
+     "milestone",
+     "His father also played for France."
+    ],
+    [
+     "clubs",
+     "Scored a famous bicycle kick for Inter against Roma in 1997."
+    ]
+   ],
+   "worldCupWinner": true
+  },
+  {
+   "id": "jean-pierre-papin",
+   "name": "Jean-Pierre Papin",
+   "nationality": "France",
+   "position": "ST",
+   "from": 1984,
+   "to": 1999,
+   "careerClubs": [
+    "Valenciennes",
+    "Club Brugge",
+    "Marseille",
+    "AC Milan",
+    "Bayern Munich",
+    "Bordeaux",
+    "Guingamp"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 1994 Champions League with AC Milan."
+   ],
+   "clues": [
+    [
+     "position",
+     "A striker famous for spectacular volleys."
+    ],
+    [
+     "nationality",
+     "Represented France at international level."
+    ],
+    [
+     "awards",
+     "Won the Ballon d'Or in 1991."
+    ],
+    [
+     "record",
+     "Was Ligue 1 top scorer five seasons in a row."
+    ]
+   ],
+   "aka": [
+    "JPP"
+   ],
+   "ballonDorAwards": 1
+  },
+  {
+   "id": "david-ginola",
+   "name": "David Ginola",
+   "nationality": "France",
+   "position": "W",
+   "from": 1985,
+   "to": 2002,
+   "careerClubs": [
+    "Toulon",
+    "Racing Paris",
+    "Brest",
+    "Paris Saint-Germain",
+    "Newcastle United",
+    "Tottenham Hotspur",
+    "Aston Villa",
+    "Everton"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 1999 League Cup with Tottenham."
+   ],
+   "clues": [
+    [
+     "position",
+     "A flamboyant, long-haired winger."
+    ],
+    [
+     "nationality",
+     "Represented France at international level."
+    ],
+    [
+     "awards",
+     "Was voted PFA Player of the Year in 1999."
+    ],
+    [
+     "clubs",
+     "Starred in Kevin Keegan's Newcastle 'Entertainers'."
+    ]
+   ]
+  },
+  {
+   "id": "stuart-pearce",
+   "name": "Stuart Pearce",
+   "nationality": "England",
+   "position": "FB",
+   "from": 1983,
+   "to": 2002,
+   "careerClubs": [
+    "Coventry City",
+    "Nottingham Forest",
+    "Newcastle United",
+    "West Ham United",
+    "Manchester City"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the League Cup with Nottingham Forest in 1989 and 1990."
+   ],
+   "clues": [
+    [
+     "position",
+     "A ferocious left-back nicknamed 'Psycho'."
+    ],
+    [
+     "nationality",
+     "Represented England at international level."
+    ],
+    [
+     "international",
+     "Exorcised a 1990 penalty miss by scoring against Spain at Euro 96."
+    ],
+    [
+     "clubs",
+     "Spent 12 years at the City Ground."
+    ]
+   ],
+   "aka": [
+    "Psycho"
+   ]
+  },
+  {
+   "id": "jermain-defoe",
+   "name": "Jermain Defoe",
+   "nationality": "England",
+   "position": "ST",
+   "from": 2000,
+   "to": 2022,
+   "careerClubs": [
+    "West Ham United",
+    "Bournemouth",
+    "Tottenham Hotspur",
+    "Portsmouth",
+    "Tottenham Hotspur",
+    "Toronto FC",
+    "Sunderland",
+    "Bournemouth",
+    "Rangers",
+    "Sunderland"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 2008 League Cup with Tottenham."
+   ],
+   "clues": [
+    [
+     "position",
+     "A sharp, compact finisher."
+    ],
+    [
+     "nationality",
+     "Represented England at international level."
+    ],
+    [
+     "record",
+     "Scored five goals in one Premier League game against Wigan in 2009."
+    ],
+    [
+     "milestone",
+     "Scored 162 Premier League goals."
+    ]
+   ]
+  },
+  {
+   "id": "joe-cole",
+   "name": "Joe Cole",
+   "nationality": "England",
+   "position": "AM",
+   "from": 1998,
+   "to": 2018,
+   "careerClubs": [
+    "West Ham United",
+    "Chelsea",
+    "Liverpool",
+    "Lille",
+    "West Ham United",
+    "Aston Villa",
+    "Coventry City",
+    "Tampa Bay Rowdies"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won three Premier League titles with Chelsea."
+   ],
+   "clues": [
+    [
+     "position",
+     "A skilful attacking midfielder who could play wide."
+    ],
+    [
+     "nationality",
+     "Represented England at international level."
+    ],
+    [
+     "international",
+     "Scored a looping volley against Sweden at the 2006 World Cup."
+    ],
+    [
+     "clubs",
+     "Was West Ham's teenage captain before moving across London."
+    ]
+   ]
+  },
+  {
+   "id": "emile-heskey",
+   "name": "Emile Heskey",
+   "nationality": "England",
+   "position": "ST",
+   "from": 1995,
+   "to": 2016,
+   "careerClubs": [
+    "Leicester City",
+    "Liverpool",
+    "Birmingham City",
+    "Wigan Athletic",
+    "Aston Villa",
+    "Newcastle Jets",
+    "Bolton Wanderers"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won a cup treble with Liverpool in 2001."
+   ],
+   "clues": [
+    [
+     "position",
+     "A big, unselfish centre-forward."
+    ],
+    [
+     "nationality",
+     "Represented England at international level."
+    ],
+    [
+     "international",
+     "Scored in England's 5-1 win in Munich in 2001."
+    ],
+    [
+     "milestone",
+     "Celebrated by pretending to be a DJ."
+    ]
+   ]
+  },
+  {
+   "id": "daniel-sturridge",
+   "name": "Daniel Sturridge",
+   "nationality": "England",
+   "position": "ST",
+   "from": 2006,
+   "to": 2022,
+   "careerClubs": [
+    "Manchester City",
+    "Chelsea",
+    "Bolton Wanderers",
+    "Liverpool",
+    "West Bromwich Albion",
+    "Trabzonspor",
+    "Perth Glory"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the Champions League with Chelsea in 2012 and Liverpool in 2019."
+   ],
+   "clues": [
+    [
+     "position",
+     "A skilful striker with a dance celebration."
+    ],
+    [
+     "nationality",
+     "Represented England at international level."
+    ],
+    [
+     "clubs",
+     "Formed the 'SAS' partnership with Luis Suárez."
+    ],
+    [
+     "milestone",
+     "Scored a famous last-minute equaliser at Stamford Bridge in 2018."
+    ]
+   ]
+  },
+  {
+   "id": "ricardo-carvalho",
+   "name": "Ricardo Carvalho",
+   "nationality": "Portugal",
+   "position": "CB",
+   "from": 1997,
+   "to": 2017,
+   "careerClubs": [
+    "Porto",
+    "Leça",
+    "Vitória Setúbal",
+    "Alverca",
+    "Porto",
+    "Chelsea",
+    "Real Madrid",
+    "Monaco",
+    "Shanghai SIPG"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 2004 Champions League with Porto.",
+    "Won Euro 2016 with Portugal."
+   ],
+   "clues": [
+    [
+     "position",
+     "An intelligent, quick centre-back."
+    ],
+    [
+     "nationality",
+     "Represented Portugal at international level."
+    ],
+    [
+     "clubs",
+     "Followed José Mourinho to three different clubs."
+    ],
+    [
+     "clubs",
+     "Partnered John Terry in two title-winning seasons."
+    ]
+   ]
+  },
+  {
+   "id": "ricardo-quaresma",
+   "name": "Ricardo Quaresma",
+   "nationality": "Portugal",
+   "position": "W",
+   "from": 2001,
+   "to": 2022,
+   "careerClubs": [
+    "Sporting CP",
+    "Barcelona",
+    "Porto",
+    "Inter Milan",
+    "Chelsea",
+    "Beşiktaş",
+    "Al-Ahli",
+    "Porto",
+    "Beşiktaş",
+    "Kasımpaşa",
+    "Vitória Guimarães"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won Euro 2016 with Portugal."
+   ],
+   "clues": [
+    [
+     "position",
+     "A tricky winger with a showman's streak."
+    ],
+    [
+     "nationality",
+     "Represented Portugal at international level."
+    ],
+    [
+     "milestone",
+     "Famous for shooting and crossing with the outside of his foot, the 'trivela'."
+    ],
+    [
+     "clubs",
+     "Came through the same academy as Cristiano Ronaldo."
+    ]
+   ]
+  },
+  {
+   "id": "branislav-ivanovic",
+   "name": "Branislav Ivanović",
+   "nationality": "Serbia",
+   "position": "FB",
+   "from": 2002,
+   "to": 2021,
+   "careerClubs": [
+    "OFK Beograd",
+    "Lokomotiv Moscow",
+    "Chelsea",
+    "Zenit",
+    "West Bromwich Albion"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 2012 Champions League and 2013 Europa League with Chelsea."
+   ],
+   "clues": [
+    [
+     "position",
+     "A physical right-back who could also play centre-back."
+    ],
+    [
+     "nationality",
+     "Represented Serbia at international level."
+    ],
+    [
+     "milestone",
+     "Headed the winner in the 2013 Europa League final."
+    ],
+    [
+     "record",
+     "His country's most-capped player."
+    ]
+   ],
+   "secondaryPositions": [
+    "CB"
+   ]
+  },
+  {
+   "id": "claudio-caniggia",
+   "name": "Claudio Caniggia",
+   "nationality": "Argentina",
+   "position": "ST",
+   "from": 1985,
+   "to": 2004,
+   "careerClubs": [
+    "River Plate",
+    "Hellas Verona",
+    "Atalanta",
+    "Roma",
+    "Benfica",
+    "Boca Juniors",
+    "Dundee",
+    "Rangers",
+    "Qatar SC"
+   ],
+   "difficulty": "medium",
+   "honours": [],
+   "clues": [
+    [
+     "position",
+     "A blond, very fast striker."
+    ],
+    [
+     "nationality",
+     "Represented Argentina at international level."
+    ],
+    [
+     "international",
+     "Scored the winner against Brazil at the 1990 World Cup after a Maradona run."
+    ],
+    [
+     "clubs",
+     "Played in Scotland in his thirties."
+    ]
+   ],
+   "aka": [
+    "El Pájaro"
+   ]
+  },
+  {
+   "id": "fernando-morientes",
+   "name": "Fernando Morientes",
+   "nationality": "Spain",
+   "position": "ST",
+   "from": 1993,
+   "to": 2010,
+   "careerClubs": [
+    "Albacete",
+    "Real Zaragoza",
+    "Real Madrid",
+    "Monaco",
+    "Liverpool",
+    "Valencia",
+    "Marseille"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won three Champions Leagues with Real Madrid."
+   ],
+   "clues": [
+    [
+     "position",
+     "A centre-forward famous for his heading."
+    ],
+    [
+     "nationality",
+     "Represented Spain at international level."
+    ],
+    [
+     "milestone",
+     "Knocked his parent club out of the Champions League while on loan at Monaco in 2004."
+    ],
+    [
+     "clubs",
+     "Scored the opening goal of the 2000 Champions League final."
+    ]
+   ]
+  },
+  {
+   "id": "gaizka-mendieta",
+   "name": "Gaizka Mendieta",
+   "nationality": "Spain",
+   "position": "CM",
+   "from": 1992,
+   "to": 2008,
+   "careerClubs": [
+    "Castellón",
+    "Valencia",
+    "Lazio",
+    "Barcelona",
+    "Middlesbrough"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 2004 League Cup with Middlesbrough."
+   ],
+   "clues": [
+    [
+     "position",
+     "A blond, attacking central midfielder with a long-range shot."
+    ],
+    [
+     "nationality",
+     "Represented Spain at international level."
+    ],
+    [
+     "clubs",
+     "Captained Valencia to two Champions League finals."
+    ],
+    [
+     "transfer",
+     "Moved to Rome in 2001 for a fee that made him one of the world's most expensive players."
+    ]
+   ]
+  },
+  {
+   "id": "steve-mcmanaman",
+   "name": "Steve McManaman",
+   "nationality": "England",
+   "position": "W",
+   "from": 1990,
+   "to": 2005,
+   "careerClubs": [
+    "Liverpool",
+    "Real Madrid",
+    "Manchester City"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the Champions League with Real Madrid in 2000 and 2002."
+   ],
+   "clues": [
+    [
+     "position",
+     "A long-striding, dribbling winger."
+    ],
+    [
+     "nationality",
+     "Represented England at international level."
+    ],
+    [
+     "clubs",
+     "Scored a volley in the 2000 Champions League final."
+    ],
+    [
+     "transfer",
+     "Left Anfield on a free transfer for Spain in 1999."
+    ]
+   ],
+   "aka": [
+    "Macca"
+   ]
+  },
+  {
+   "id": "paul-ince",
+   "name": "Paul Ince",
+   "nationality": "England",
+   "position": "CM",
+   "from": 1986,
+   "to": 2007,
+   "careerClubs": [
+    "West Ham United",
+    "Manchester United",
+    "Inter Milan",
+    "Liverpool",
+    "Middlesbrough",
+    "Wolverhampton Wanderers",
+    "Swindon Town",
+    "Macclesfield Town"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the Premier League with Manchester United in 1993 and 1994."
+   ],
+   "clues": [
+    [
+     "position",
+     "A combative central midfielder nicknamed 'The Guv'nor'."
+    ],
+    [
+     "nationality",
+     "Represented England at international level."
+    ],
+    [
+     "international",
+     "Became the first Black player to captain England, in 1993."
+    ],
+    [
+     "milestone",
+     "Played on with a bandaged, bloodied head against Italy in 1997."
+    ]
+   ],
+   "aka": [
+    "The Guv'nor"
+   ]
+  },
+  {
+   "id": "jens-lehmann",
+   "name": "Jens Lehmann",
+   "nationality": "Germany",
+   "position": "GK",
+   "from": 1988,
+   "to": 2011,
+   "careerClubs": [
+    "Schalke 04",
+    "AC Milan",
+    "Borussia Dortmund",
+    "Arsenal",
+    "VfB Stuttgart",
+    "Arsenal"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 2003-04 Premier League unbeaten with Arsenal.",
+    "Won the 1997 UEFA Cup with Schalke."
+   ],
+   "clues": [
+    [
+     "position",
+     "A fiery, commanding goalkeeper."
+    ],
+    [
+     "nationality",
+     "Represented Germany at international level."
+    ],
+    [
+     "international",
+     "Used a note in his sock during the 2006 World Cup shoot-out against Argentina."
+    ],
+    [
+     "milestone",
+     "Was the first player sent off in a Champions League final, in 2006."
+    ]
+   ]
+  },
+  {
+   "id": "oliver-bierhoff",
+   "name": "Oliver Bierhoff",
+   "nationality": "Germany",
+   "position": "ST",
+   "from": 1986,
+   "to": 2003,
+   "careerClubs": [
+    "Bayer Uerdingen",
+    "Hamburger SV",
+    "Borussia Mönchengladbach",
+    "Austria Salzburg",
+    "Ascoli",
+    "Udinese",
+    "AC Milan",
+    "Monaco",
+    "Chievo"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won Euro 96 with Germany.",
+    "Won Serie A with AC Milan in 1999."
+   ],
+   "clues": [
+    [
+     "position",
+     "A tall striker who was deadly in the air."
+    ],
+    [
+     "nationality",
+     "Represented Germany at international level."
+    ],
+    [
+     "international",
+     "Scored the first golden goal in a major final, at Euro 96."
+    ],
+    [
+     "record",
+     "Was Serie A's top scorer with Udinese in 1998."
+    ]
+   ]
+  },
+  {
+   "id": "rudi-voller",
+   "name": "Rudi Völler",
+   "nationality": "Germany",
+   "position": "ST",
+   "from": 1977,
+   "to": 1996,
+   "careerClubs": [
+    "Kickers Offenbach",
+    "1860 Munich",
+    "Werder Bremen",
+    "Roma",
+    "Marseille",
+    "Bayer Leverkusen"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 1990 World Cup with West Germany.",
+    "Won the 1993 Champions League with Marseille."
+   ],
+   "clues": [
+    [
+     "position",
+     "A curly-haired, moustached centre-forward."
+    ],
+    [
+     "nationality",
+     "Represented Germany at international level."
+    ],
+    [
+     "clubs",
+     "Was nicknamed 'Der Tante Käthe' and became a hero in Rome."
+    ],
+    [
+     "milestone",
+     "Later coached his country to the 2002 World Cup final."
+    ]
+   ],
+   "aka": [
+    "Voller"
+   ],
+   "worldCupWinner": true
+  },
+  {
+   "id": "zvonimir-boban",
+   "name": "Zvonimir Boban",
+   "nationality": "Croatia",
+   "position": "AM",
+   "from": 1985,
+   "to": 2001,
+   "careerClubs": [
+    "Dinamo Zagreb",
+    "Bari",
+    "AC Milan",
+    "Celta Vigo"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 1994 Champions League with AC Milan."
+   ],
+   "clues": [
+    [
+     "position",
+     "An elegant, cerebral playmaker."
+    ],
+    [
+     "nationality",
+     "Represented Croatia at international level."
+    ],
+    [
+     "milestone",
+     "Famously kicked a policeman during a riot at a Zagreb match in 1990."
+    ],
+    [
+     "clubs",
+     "Won four Serie A titles in Milan."
+    ]
+   ]
+  },
+  {
+   "id": "rustu-recber",
+   "name": "Rüştü Reçber",
+   "nationality": "Turkey",
+   "position": "GK",
+   "from": 1993,
+   "to": 2012,
+   "careerClubs": [
+    "Antalyaspor",
+    "Fenerbahçe",
+    "Barcelona",
+    "Beşiktaş"
+   ],
+   "difficulty": "medium",
+   "honours": [],
+   "clues": [
+    [
+     "position",
+     "A goalkeeper known for his eye black and ponytail."
+    ],
+    [
+     "nationality",
+     "Represented Turkey at international level."
+    ],
+    [
+     "international",
+     "Was named in the team of the tournament as his country finished third at the 2002 World Cup."
+    ],
+    [
+     "record",
+     "His country's most-capped player."
+    ]
+   ],
+   "aka": [
+    "Rustu",
+    "Rüştü"
+   ]
+  },
+  {
+   "id": "shunsuke-nakamura",
+   "name": "Shunsuke Nakamura",
+   "nationality": "Japan",
+   "position": "AM",
+   "from": 1997,
+   "to": 2022,
+   "careerClubs": [
+    "Yokohama F. Marinos",
+    "Reggina",
+    "Celtic",
+    "Espanyol",
+    "Yokohama F. Marinos",
+    "Júbilo Iwata",
+    "Yokohama FC"
+   ],
+   "difficulty": "medium",
+   "honours": [],
+   "clues": [
+    [
+     "position",
+     "A left-footed playmaker and free-kick master."
+    ],
+    [
+     "nationality",
+     "Represented Japan at international level."
+    ],
+    [
+     "clubs",
+     "Scored a famous free kick against Manchester United in the Champions League in 2006."
+    ],
+    [
+     "awards",
+     "Was voted Scotland's Player of the Year in 2007."
+    ]
+   ]
+  },
+  {
+   "id": "dunga",
+   "name": "Dunga",
+   "nationality": "Brazil",
+   "position": "DM",
+   "from": 1980,
+   "to": 2000,
+   "careerClubs": [
+    "Internacional",
+    "Corinthians",
+    "Santos",
+    "Vasco da Gama",
+    "Pisa",
+    "Fiorentina",
+    "Pescara",
+    "VfB Stuttgart",
+    "Júbilo Iwata",
+    "Internacional"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 1994 World Cup with Brazil."
+   ],
+   "clues": [
+    [
+     "position",
+     "A tough, disciplined holding midfielder."
+    ],
+    [
+     "nationality",
+     "Represented Brazil at international level."
+    ],
+    [
+     "international",
+     "Lifted the World Cup as captain in 1994."
+    ],
+    [
+     "milestone",
+     "Later coached his country twice."
+    ]
+   ],
+   "worldCupWinner": true
+  },
+  {
+   "id": "julio-cesar",
+   "name": "Júlio César",
+   "nationality": "Brazil",
+   "position": "GK",
+   "from": 1997,
+   "to": 2018,
+   "careerClubs": [
+    "Flamengo",
+    "Chievo",
+    "Inter Milan",
+    "Queens Park Rangers",
+    "Toronto FC",
+    "Benfica",
+    "Flamengo"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the treble with Inter Milan in 2010."
+   ],
+   "clues": [
+    [
+     "position",
+     "An agile, athletic goalkeeper."
+    ],
+    [
+     "nationality",
+     "Represented Brazil at international level."
+    ],
+    [
+     "international",
+     "Saved two penalties in a 2014 World Cup shoot-out against Chile."
+    ],
+    [
+     "clubs",
+     "Was Inter's number one under José Mourinho."
+    ]
+   ],
+   "aka": [
+    "Julio Cesar"
+   ]
+  },
+  {
+   "id": "diego-milito",
+   "name": "Diego Milito",
+   "nationality": "Argentina",
+   "position": "ST",
+   "from": 1999,
+   "to": 2016,
+   "careerClubs": [
+    "Racing Club",
+    "Genoa",
+    "Real Zaragoza",
+    "Genoa",
+    "Inter Milan",
+    "Racing Club"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the treble with Inter Milan in 2010."
+   ],
+   "clues": [
+    [
+     "position",
+     "A clinical, intelligent centre-forward."
+    ],
+    [
+     "nationality",
+     "Represented Argentina at international level."
+    ],
+    [
+     "clubs",
+     "Scored both goals in the 2010 Champions League final."
+    ],
+    [
+     "milestone",
+     "Nicknamed 'El Príncipe' for his resemblance to Enzo Francescoli."
+    ]
+   ],
+   "aka": [
+    "El Principe"
+   ]
+  },
+  {
+   "id": "esteban-cambiasso",
+   "name": "Esteban Cambiasso",
+   "nationality": "Argentina",
+   "position": "CM",
+   "from": 1996,
+   "to": 2017,
+   "careerClubs": [
+    "Real Madrid Castilla",
+    "Argentinos Juniors",
+    "Independiente",
+    "River Plate",
+    "Real Madrid",
+    "Inter Milan",
+    "Leicester City",
+    "Olympiacos"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the treble with Inter Milan in 2010."
+   ],
+   "clues": [
+    [
+     "position",
+     "A bald, tireless midfielder who read the game brilliantly."
+    ],
+    [
+     "nationality",
+     "Represented Argentina at international level."
+    ],
+    [
+     "international",
+     "Finished a 24-pass move against Serbia and Montenegro at the 2006 World Cup."
+    ],
+    [
+     "clubs",
+     "Won five Serie A titles in a row in Milan."
+    ]
+   ],
+   "aka": [
+    "Cuchu"
+   ]
+  },
+  {
+   "id": "javier-saviola",
+   "name": "Javier Saviola",
+   "nationality": "Argentina",
+   "position": "ST",
+   "from": 1998,
+   "to": 2016,
+   "careerClubs": [
+    "River Plate",
+    "Barcelona",
+    "Monaco",
+    "Sevilla",
+    "Real Madrid",
+    "Benfica",
+    "Málaga",
+    "Olympiacos",
+    "Hellas Verona",
+    "River Plate"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 2006 UEFA Cup with Sevilla."
+   ],
+   "clues": [
+    [
+     "position",
+     "A small, quick striker nicknamed 'El Conejo' (the rabbit)."
+    ],
+    [
+     "nationality",
+     "Represented Argentina at international level."
+    ],
+    [
+     "awards",
+     "Was the top scorer and best player at the 2001 Under-20 World Cup."
+    ],
+    [
+     "clubs",
+     "Played for both Barcelona and Real Madrid."
+    ]
+   ],
+   "aka": [
+    "El Conejo"
+   ]
+  },
+  {
+   "id": "marco-materazzi",
+   "name": "Marco Materazzi",
+   "nationality": "Italy",
+   "position": "CB",
+   "from": 1991,
+   "to": 2014,
+   "careerClubs": [
+    "Marsala",
+    "Trapani",
+    "Perugia",
+    "Carpi",
+    "Perugia",
+    "Everton",
+    "Perugia",
+    "Inter Milan",
+    "Chennaiyin FC"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 2006 World Cup with Italy.",
+    "Won the treble with Inter Milan in 2010."
+   ],
+   "clues": [
+    [
+     "position",
+     "A tough, tall centre-back who scored plenty of goals."
+    ],
+    [
+     "nationality",
+     "Represented Italy at international level."
+    ],
+    [
+     "international",
+     "Scored and was headbutted by Zidane in the 2006 World Cup final."
+    ],
+    [
+     "record",
+     "Scored 12 Serie A goals in one season as a defender."
+    ]
+   ],
+   "worldCupWinner": true
+  },
+  {
+   "id": "antonio-di-natale",
+   "name": "Antonio Di Natale",
+   "nationality": "Italy",
+   "position": "ST",
+   "from": 1996,
+   "to": 2016,
+   "careerClubs": [
+    "Empoli",
+    "Iperzola",
+    "Varese",
+    "Viareggio",
+    "Empoli",
+    "Udinese"
+   ],
+   "difficulty": "medium",
+   "honours": [],
+   "clues": [
+    [
+     "position",
+     "A small, prolific striker."
+    ],
+    [
+     "nationality",
+     "Represented Italy at international level."
+    ],
+    [
+     "record",
+     "Was Serie A's top scorer in 2010 and 2011."
+    ],
+    [
+     "clubs",
+     "Spent 12 seasons in Udine and turned down Juventus."
+    ]
+   ],
+   "aka": [
+    "Totò"
+   ]
+  },
+  {
+   "id": "roberto-mancini",
+   "name": "Roberto Mancini",
+   "nationality": "Italy",
+   "position": "ST",
+   "from": 1981,
+   "to": 2001,
+   "careerClubs": [
+    "Bologna",
+    "Sampdoria",
+    "Lazio",
+    "Leicester City"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won Serie A with Sampdoria in 1991 and Lazio in 2000."
+   ],
+   "clues": [
+    [
+     "position",
+     "A creative, skilful second striker."
+    ],
+    [
+     "nationality",
+     "Represented Italy at international level."
+    ],
+    [
+     "clubs",
+     "Formed the 'goal twins' partnership with Gianluca Vialli."
+    ],
+    [
+     "milestone",
+     "Later managed his country to the Euro 2020 title."
+    ]
+   ]
+  },
+  {
+   "id": "gianluca-vialli",
+   "name": "Gianluca Vialli",
+   "nationality": "Italy",
+   "position": "ST",
+   "from": 1980,
+   "to": 1999,
+   "careerClubs": [
+    "Cremonese",
+    "Sampdoria",
+    "Juventus",
+    "Chelsea"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the 1996 Champions League with Juventus."
+   ],
+   "clues": [
+    [
+     "position",
+     "A powerful, hard-working centre-forward."
+    ],
+    [
+     "nationality",
+     "Represented Italy at international level."
+    ],
+    [
+     "clubs",
+     "Won the league with Sampdoria alongside Roberto Mancini."
+    ],
+    [
+     "milestone",
+     "Became Chelsea's player-manager in 1998."
+    ]
+   ]
+  },
+  {
+   "id": "fernando-redondo",
+   "name": "Fernando Redondo",
+   "nationality": "Argentina",
+   "position": "DM",
+   "from": 1985,
+   "to": 2004,
+   "careerClubs": [
+    "Argentinos Juniors",
+    "Tenerife",
+    "Real Madrid",
+    "AC Milan"
+   ],
+   "difficulty": "medium",
+   "honours": [
+    "Won the Champions League with Real Madrid in 1998 and 2000."
+   ],
+   "clues": [
+    [
+     "position",
+     "An elegant, long-haired holding midfielder."
+    ],
+    [
+     "nationality",
+     "Represented Argentina at international level."
+    ],
+    [
+     "clubs",
+     "Produced a famous backheel past Henning Berg at Old Trafford in 2000."
+    ],
+    [
+     "milestone",
+     "Was out injured for over two years after a move to Italy."
+    ]
+   ]
   }
+ ],
+ "daily": {
+  "2026-11-24": {
+   "playerId": "pierre-emerick-aubameyang",
+   "theme": "Champions League night: Arsenal vs Dortmund"
+  },
+  "2026-11-28": {
+   "playerId": "emmanuel-adebayor",
+   "theme": "Big game: Arsenal vs Man City"
+  },
+  "2026-12-05": {
+   "playerId": "sol-campbell",
+   "theme": "North London derby weekend"
+  },
+  "2026-12-08": {
+   "playerId": "yaya-toure",
+   "theme": "Champions League: Barcelona vs Man City"
+  },
+  "2026-12-12": {
+   "playerId": "frank-lampard",
+   "theme": "Big game: Man City vs Chelsea"
+  },
+  "2026-12-13": {
+   "playerId": "francesco-totti",
+   "theme": "Rome derby day: Lazio vs Roma"
+  },
+  "2026-12-19": {
+   "playerId": "robin-van-persie",
+   "theme": "Big game: Arsenal vs Man Utd"
+  },
+  "2026-12-25": {
+   "playerId": "ronaldinho",
+   "theme": "Merry Christmas! A festive legend"
+  },
+  "2026-12-26": {
+   "playerId": "steven-gerrard",
+   "theme": "Boxing Day football"
+  },
+  "2027-01-01": {
+   "playerId": "zinedine-zidane",
+   "theme": "Happy New Year! The first case of 2027"
+  },
+  "2027-01-10": {
+   "playerId": "zlatan-ibrahimovic",
+   "theme": "Derby d'Italia weekend: Inter vs Juventus"
+  },
+  "2027-01-20": {
+   "playerId": "bastian-schweinsteiger",
+   "theme": "Champions League: Man Utd vs Bayern"
+  },
+  "2027-01-27": {
+   "playerId": "cesc-fabregas",
+   "theme": "Champions League: Barcelona vs Como"
+  }
+ },
+ "clubs": {
+  "Grenoble": "Ligue 2",
+  "Istres": "Ligue 2",
+  "Tours": "Ligue 2",
+  "Envigado": "Categoría Primera A",
+  "Minnesota United": "MLS",
+  "Guadalajara": "Liga MX",
+  "Atlético Dallas": "USL Championship",
+  "Peterborough United": "EFL League One",
+  "PEC Zwolle": "Eredivisie",
+  "Cambuur": "Eredivisie",
+  "Go Ahead Eagles": "Eredivisie",
+  "Treviso": "Serie B",
+  "Bari": "Serie A",
+  "Union Berlin": "Bundesliga",
+  "Modena": "Serie B",
+  "Empoli": "Serie A",
+  "Fiorenzuola": "Serie C",
+  "Lodigiani": "Serie C",
+  "Al-Nasr": "UAE Pro League",
+  "Olaria": "Brazilian lower leagues",
+  "Johor Darul Ta'zim": "Malaysia Super League",
+  "Toulouse": "Ligue 1",
+  "Lyn": "Eliteserien",
+  "Tianjin TEDA": "Chinese Super League",
+  "Kuwait SC": "Kuwait Premier League",
+  "Liberty Professionals": "Ghana Premier League",
+  "Al Ain": "UAE Pro League",
+  "Shanghai SIPG": "Chinese Super League",
+  "NorthEast United": "Indian Super League",
+  "Legon Cities": "Ghana Premier League",
+  "Strasbourg": "Ligue 1",
+  "Club Brugge": "Belgian Pro League",
+  "Toulon": "Ligue 1",
+  "Toronto FC": "MLS",
+  "Tampa Bay Rowdies": "USL Championship",
+  "Newcastle Jets": "A-League",
+  "Leça": "Primeira Liga",
+  "Vitória Setúbal": "Primeira Liga",
+  "Kasımpaşa": "Süper Lig",
+  "OFK Beograd": "Serbian SuperLiga",
+  "Lokomotiv Moscow": "Russian Premier League",
+  "Zenit": "Russian Premier League",
+  "Dundee": "Scottish Premiership",
+  "Albacete": "La Liga",
+  "Castellón": "Segunda División",
+  "Swindon Town": "EFL League Two",
+  "Macclesfield Town": "EFL League Two",
+  "Bayer Uerdingen": "Bundesliga",
+  "Austria Salzburg": "Austrian Bundesliga",
+  "Ascoli": "Serie A",
+  "Chievo": "Serie A",
+  "Kickers Offenbach": "2. Bundesliga",
+  "Yokohama F. Marinos": "J1 League",
+  "Reggina": "Serie A",
+  "Júbilo Iwata": "J1 League",
+  "Yokohama FC": "J1 League",
+  "Pescara": "Serie B",
+  "Real Madrid Castilla": "Segunda División",
+  "Marsala": "Serie C",
+  "Trapani": "Serie C",
+  "Carpi": "Serie C",
+  "Iperzola": "Serie C",
+  "Varese": "Serie C",
+  "Viareggio": "Serie C",
+  "Tenerife": "La Liga"
+ },
+ "clubShort": {
+  "Minnesota United": "Minnesota",
+  "Atlético Dallas": "Atl. Dallas",
+  "Peterborough United": "Peterborough",
+  "Go Ahead Eagles": "Go Ahead",
+  "Johor Darul Ta'zim": "Johor DT",
+  "Liberty Professionals": "Liberty Pros",
+  "NorthEast United": "NorthEast Utd",
+  "Legon Cities": "Legon",
+  "Tampa Bay Rowdies": "Tampa Bay",
+  "Newcastle Jets": "Newcastle Jets",
+  "Vitória Setúbal": "Setúbal",
+  "Lokomotiv Moscow": "Lokomotiv",
+  "Macclesfield Town": "Macclesfield",
+  "Bayer Uerdingen": "Uerdingen",
+  "Austria Salzburg": "Salzburg",
+  "Kickers Offenbach": "Offenbach",
+  "Yokohama F. Marinos": "Yokohama FM",
+  "Real Madrid Castilla": "Castilla",
+  "Shanghai SIPG": "Shanghai SIPG"
+ },
+ "leagueShort": {
+  "Malaysia Super League": "Malaysia SL",
+  "Kuwait Premier League": "Kuwait PL",
+  "Ghana Premier League": "Ghana PL"
+ },
+ "lineups": [
+  {
+   "id": "arsenal-2006",
+   "team": "Arsenal",
+   "match": "Champions League final vs Barcelona, Paris",
+   "year": 2006,
+   "formation": "4-5-1",
+   "starId": "thierry-henry",
+   "rows": [
+    [
+     {
+      "name": "Jens Lehmann",
+      "accept": [
+       "Jens Lehmann",
+       "Lehmann"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Ashley Cole",
+      "accept": [
+       "Ashley Cole",
+       "Cole"
+      ]
+     },
+     {
+      "name": "Sol Campbell",
+      "accept": [
+       "Sol Campbell",
+       "Campbell"
+      ]
+     },
+     {
+      "name": "Kolo Touré",
+      "accept": [
+       "Kolo Touré",
+       "Kolo Toure",
+       "Toure",
+       "Touré"
+      ]
+     },
+     {
+      "name": "Emmanuel Eboué",
+      "accept": [
+       "Emmanuel Eboué",
+       "Emmanuel Eboue",
+       "Eboue",
+       "Eboué"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Robert Pirès",
+      "accept": [
+       "Robert Pirès",
+       "Robert Pires",
+       "Pires",
+       "Pirès"
+      ]
+     },
+     {
+      "name": "Cesc Fàbregas",
+      "accept": [
+       "Cesc Fàbregas",
+       "Cesc Fabregas",
+       "Fabregas",
+       "Fàbregas",
+       "Cesc"
+      ]
+     },
+     {
+      "name": "Gilberto Silva",
+      "accept": [
+       "Gilberto Silva",
+       "Gilberto"
+      ]
+     },
+     {
+      "name": "Alexander Hleb",
+      "accept": [
+       "Alexander Hleb",
+       "Hleb"
+      ]
+     },
+     {
+      "name": "Freddie Ljungberg",
+      "accept": [
+       "Freddie Ljungberg",
+       "Ljungberg"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Thierry Henry",
+      "accept": [
+       "Thierry Henry",
+       "Henry"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "milan-2007",
+   "team": "AC Milan",
+   "match": "Champions League final vs Liverpool, Athens",
+   "year": 2007,
+   "formation": "4-3-2-1",
+   "starId": "kaka",
+   "rows": [
+    [
+     {
+      "name": "Dida",
+      "accept": [
+       "Dida"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Marek Jankulovski",
+      "accept": [
+       "Marek Jankulovski",
+       "Jankulovski"
+      ]
+     },
+     {
+      "name": "Paolo Maldini",
+      "accept": [
+       "Paolo Maldini",
+       "Maldini"
+      ]
+     },
+     {
+      "name": "Alessandro Nesta",
+      "accept": [
+       "Alessandro Nesta",
+       "Nesta"
+      ]
+     },
+     {
+      "name": "Massimo Oddo",
+      "accept": [
+       "Massimo Oddo",
+       "Oddo"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Massimo Ambrosini",
+      "accept": [
+       "Massimo Ambrosini",
+       "Ambrosini"
+      ]
+     },
+     {
+      "name": "Andrea Pirlo",
+      "accept": [
+       "Andrea Pirlo",
+       "Pirlo"
+      ]
+     },
+     {
+      "name": "Gennaro Gattuso",
+      "accept": [
+       "Gennaro Gattuso",
+       "Gattuso",
+       "Rino Gattuso"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Clarence Seedorf",
+      "accept": [
+       "Clarence Seedorf",
+       "Seedorf"
+      ]
+     },
+     {
+      "name": "Kaká",
+      "accept": [
+       "Kaká",
+       "Kaka",
+       "Ricardo Kaka"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Filippo Inzaghi",
+      "accept": [
+       "Filippo Inzaghi",
+       "Inzaghi",
+       "Pippo Inzaghi"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inter-2010",
+   "team": "Inter Milan",
+   "match": "Champions League final vs Bayern Munich, Madrid",
+   "year": 2010,
+   "formation": "4-2-3-1",
+   "starId": "wesley-sneijder",
+   "rows": [
+    [
+     {
+      "name": "Júlio César",
+      "accept": [
+       "Júlio César",
+       "Julio Cesar"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Cristian Chivu",
+      "accept": [
+       "Cristian Chivu",
+       "Chivu"
+      ]
+     },
+     {
+      "name": "Walter Samuel",
+      "accept": [
+       "Walter Samuel",
+       "Samuel"
+      ]
+     },
+     {
+      "name": "Lúcio",
+      "accept": [
+       "Lúcio",
+       "Lucio"
+      ]
+     },
+     {
+      "name": "Maicon",
+      "accept": [
+       "Maicon"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Esteban Cambiasso",
+      "accept": [
+       "Esteban Cambiasso",
+       "Cambiasso"
+      ]
+     },
+     {
+      "name": "Javier Zanetti",
+      "accept": [
+       "Javier Zanetti",
+       "Zanetti"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Goran Pandev",
+      "accept": [
+       "Goran Pandev",
+       "Pandev"
+      ]
+     },
+     {
+      "name": "Wesley Sneijder",
+      "accept": [
+       "Wesley Sneijder",
+       "Sneijder"
+      ]
+     },
+     {
+      "name": "Samuel Eto'o",
+      "accept": [
+       "Samuel Eto'o",
+       "Samuel Etoo",
+       "Eto'o",
+       "Etoo"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Diego Milito",
+      "accept": [
+       "Diego Milito",
+       "Milito"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "bayern-2013",
+   "team": "Bayern Munich",
+   "match": "Champions League final vs Borussia Dortmund, Wembley",
+   "year": 2013,
+   "formation": "4-2-3-1",
+   "starId": "arjen-robben",
+   "rows": [
+    [
+     {
+      "name": "Manuel Neuer",
+      "accept": [
+       "Manuel Neuer",
+       "Neuer"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "David Alaba",
+      "accept": [
+       "David Alaba",
+       "Alaba"
+      ]
+     },
+     {
+      "name": "Dante",
+      "accept": [
+       "Dante"
+      ]
+     },
+     {
+      "name": "Jérôme Boateng",
+      "accept": [
+       "Jérôme Boateng",
+       "Jerome Boateng",
+       "Boateng"
+      ]
+     },
+     {
+      "name": "Philipp Lahm",
+      "accept": [
+       "Philipp Lahm",
+       "Lahm"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Bastian Schweinsteiger",
+      "accept": [
+       "Bastian Schweinsteiger",
+       "Schweinsteiger"
+      ]
+     },
+     {
+      "name": "Javi Martínez",
+      "accept": [
+       "Javi Martínez",
+       "Javi Martinez",
+       "Martinez",
+       "Martínez"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Franck Ribéry",
+      "accept": [
+       "Franck Ribéry",
+       "Franck Ribery",
+       "Ribery",
+       "Ribéry"
+      ]
+     },
+     {
+      "name": "Thomas Müller",
+      "accept": [
+       "Thomas Müller",
+       "Thomas Muller",
+       "Muller",
+       "Müller",
+       "Mueller"
+      ]
+     },
+     {
+      "name": "Arjen Robben",
+      "accept": [
+       "Arjen Robben",
+       "Robben"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Mario Mandžukić",
+      "accept": [
+       "Mario Mandžukić",
+       "Mario Mandzukic",
+       "Mandzukic",
+       "Mandžukić"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "brazil-1970",
+   "team": "Brazil",
+   "match": "World Cup final vs Italy, Mexico City",
+   "year": 1970,
+   "formation": "4-2-4",
+   "starId": "pele",
+   "rows": [
+    [
+     {
+      "name": "Félix",
+      "accept": [
+       "Félix",
+       "Felix"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Everaldo",
+      "accept": [
+       "Everaldo"
+      ]
+     },
+     {
+      "name": "Piazza",
+      "accept": [
+       "Piazza",
+       "Wilson Piazza"
+      ]
+     },
+     {
+      "name": "Brito",
+      "accept": [
+       "Brito"
+      ]
+     },
+     {
+      "name": "Carlos Alberto",
+      "accept": [
+       "Carlos Alberto",
+       "Carlos Alberto Torres"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Clodoaldo",
+      "accept": [
+       "Clodoaldo"
+      ]
+     },
+     {
+      "name": "Gérson",
+      "accept": [
+       "Gérson",
+       "Gerson"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Rivellino",
+      "accept": [
+       "Rivellino",
+       "Rivelino"
+      ]
+     },
+     {
+      "name": "Tostão",
+      "accept": [
+       "Tostão",
+       "Tostao"
+      ]
+     },
+     {
+      "name": "Pelé",
+      "accept": [
+       "Pelé",
+       "Pele"
+      ]
+     },
+     {
+      "name": "Jairzinho",
+      "accept": [
+       "Jairzinho"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "liverpool-2019",
+   "team": "Liverpool",
+   "match": "Champions League final vs Tottenham, Madrid",
+   "year": 2019,
+   "formation": "4-3-3",
+   "starId": "mohamed-salah",
+   "rows": [
+    [
+     {
+      "name": "Alisson",
+      "accept": [
+       "Alisson",
+       "Alisson Becker"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Andy Robertson",
+      "accept": [
+       "Andy Robertson",
+       "Robertson"
+      ]
+     },
+     {
+      "name": "Virgil van Dijk",
+      "accept": [
+       "Virgil van Dijk",
+       "Van Dijk",
+       "VVD"
+      ]
+     },
+     {
+      "name": "Joël Matip",
+      "accept": [
+       "Joël Matip",
+       "Joel Matip",
+       "Matip"
+      ]
+     },
+     {
+      "name": "Trent Alexander-Arnold",
+      "accept": [
+       "Trent Alexander-Arnold",
+       "Alexander-Arnold",
+       "Alexander Arnold",
+       "Trent",
+       "TAA"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Georginio Wijnaldum",
+      "accept": [
+       "Georginio Wijnaldum",
+       "Wijnaldum",
+       "Gini Wijnaldum"
+      ]
+     },
+     {
+      "name": "Fabinho",
+      "accept": [
+       "Fabinho"
+      ]
+     },
+     {
+      "name": "Jordan Henderson",
+      "accept": [
+       "Jordan Henderson",
+       "Henderson"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Sadio Mané",
+      "accept": [
+       "Sadio Mané",
+       "Sadio Mane",
+       "Mane",
+       "Mané"
+      ]
+     },
+     {
+      "name": "Roberto Firmino",
+      "accept": [
+       "Roberto Firmino",
+       "Firmino"
+      ]
+     },
+     {
+      "name": "Mohamed Salah",
+      "accept": [
+       "Mohamed Salah",
+       "Salah",
+       "Mo Salah"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "man-utd-2008",
+   "team": "Manchester United",
+   "match": "Champions League final vs Chelsea, Moscow",
+   "year": 2008,
+   "formation": "4-3-3",
+   "starId": "cristiano-ronaldo",
+   "rows": [
+    [
+     {
+      "name": "Edwin van der Sar",
+      "accept": [
+       "Edwin van der Sar",
+       "Van der Sar"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Patrice Evra",
+      "accept": [
+       "Patrice Evra",
+       "Evra"
+      ]
+     },
+     {
+      "name": "Nemanja Vidić",
+      "accept": [
+       "Nemanja Vidić",
+       "Nemanja Vidic",
+       "Vidic",
+       "Vidić"
+      ]
+     },
+     {
+      "name": "Rio Ferdinand",
+      "accept": [
+       "Rio Ferdinand",
+       "Ferdinand"
+      ]
+     },
+     {
+      "name": "Wes Brown",
+      "accept": [
+       "Wes Brown",
+       "Brown"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Michael Carrick",
+      "accept": [
+       "Michael Carrick",
+       "Carrick"
+      ]
+     },
+     {
+      "name": "Paul Scholes",
+      "accept": [
+       "Paul Scholes",
+       "Scholes"
+      ]
+     },
+     {
+      "name": "Owen Hargreaves",
+      "accept": [
+       "Owen Hargreaves",
+       "Hargreaves"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Cristiano Ronaldo",
+      "accept": [
+       "Cristiano Ronaldo",
+       "Ronaldo",
+       "CR7"
+      ]
+     },
+     {
+      "name": "Carlos Tevez",
+      "accept": [
+       "Carlos Tevez",
+       "Tevez"
+      ]
+     },
+     {
+      "name": "Wayne Rooney",
+      "accept": [
+       "Wayne Rooney",
+       "Rooney"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "barcelona-2009",
+   "team": "Barcelona",
+   "match": "Champions League final vs Manchester United, Rome",
+   "year": 2009,
+   "formation": "4-3-3",
+   "starId": "lionel-messi",
+   "rows": [
+    [
+     {
+      "name": "Víctor Valdés",
+      "accept": [
+       "Víctor Valdés",
+       "Victor Valdes",
+       "Valdes",
+       "Valdés"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Sylvinho",
+      "accept": [
+       "Sylvinho"
+      ]
+     },
+     {
+      "name": "Gerard Piqué",
+      "accept": [
+       "Gerard Piqué",
+       "Gerard Pique",
+       "Pique",
+       "Piqué"
+      ]
+     },
+     {
+      "name": "Yaya Touré",
+      "accept": [
+       "Yaya Touré",
+       "Yaya Toure",
+       "Toure",
+       "Touré"
+      ]
+     },
+     {
+      "name": "Carles Puyol",
+      "accept": [
+       "Carles Puyol",
+       "Puyol"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Andrés Iniesta",
+      "accept": [
+       "Andrés Iniesta",
+       "Andres Iniesta",
+       "Iniesta"
+      ]
+     },
+     {
+      "name": "Sergio Busquets",
+      "accept": [
+       "Sergio Busquets",
+       "Busquets"
+      ]
+     },
+     {
+      "name": "Xavi",
+      "accept": [
+       "Xavi",
+       "Xavi Hernandez",
+       "Xavi Hernández"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Thierry Henry",
+      "accept": [
+       "Thierry Henry",
+       "Henry"
+      ]
+     },
+     {
+      "name": "Samuel Eto'o",
+      "accept": [
+       "Samuel Eto'o",
+       "Samuel Etoo",
+       "Eto'o",
+       "Etoo"
+      ]
+     },
+     {
+      "name": "Lionel Messi",
+      "accept": [
+       "Lionel Messi",
+       "Messi",
+       "Leo Messi"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "spain-2008",
+   "team": "Spain",
+   "match": "Euro 2008 final vs Germany, Vienna",
+   "year": 2008,
+   "formation": "4-1-4-1",
+   "starId": "fernando-torres",
+   "rows": [
+    [
+     {
+      "name": "Iker Casillas",
+      "accept": [
+       "Iker Casillas",
+       "Casillas"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Joan Capdevila",
+      "accept": [
+       "Joan Capdevila",
+       "Capdevila"
+      ]
+     },
+     {
+      "name": "Carles Puyol",
+      "accept": [
+       "Carles Puyol",
+       "Puyol"
+      ]
+     },
+     {
+      "name": "Carlos Marchena",
+      "accept": [
+       "Carlos Marchena",
+       "Marchena"
+      ]
+     },
+     {
+      "name": "Sergio Ramos",
+      "accept": [
+       "Sergio Ramos",
+       "Ramos"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Marcos Senna",
+      "accept": [
+       "Marcos Senna",
+       "Senna"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Andrés Iniesta",
+      "accept": [
+       "Andrés Iniesta",
+       "Andres Iniesta",
+       "Iniesta"
+      ]
+     },
+     {
+      "name": "Xavi",
+      "accept": [
+       "Xavi",
+       "Xavi Hernandez",
+       "Xavi Hernández"
+      ]
+     },
+     {
+      "name": "Cesc Fàbregas",
+      "accept": [
+       "Cesc Fàbregas",
+       "Cesc Fabregas",
+       "Fabregas",
+       "Fàbregas",
+       "Cesc"
+      ]
+     },
+     {
+      "name": "David Silva",
+      "accept": [
+       "David Silva",
+       "Silva"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Fernando Torres",
+      "accept": [
+       "Fernando Torres",
+       "Torres",
+       "Nando Torres"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "real-madrid-2002",
+   "team": "Real Madrid",
+   "match": "Champions League final vs Bayer Leverkusen, Glasgow",
+   "year": 2002,
+   "formation": "4-4-2",
+   "starId": "zinedine-zidane",
+   "rows": [
+    [
+     {
+      "name": "César Sánchez",
+      "accept": [
+       "César Sánchez",
+       "Cesar Sanchez",
+       "César",
+       "Cesar"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Roberto Carlos",
+      "accept": [
+       "Roberto Carlos"
+      ]
+     },
+     {
+      "name": "Iván Helguera",
+      "accept": [
+       "Iván Helguera",
+       "Ivan Helguera",
+       "Helguera"
+      ]
+     },
+     {
+      "name": "Fernando Hierro",
+      "accept": [
+       "Fernando Hierro",
+       "Hierro"
+      ]
+     },
+     {
+      "name": "Míchel Salgado",
+      "accept": [
+       "Míchel Salgado",
+       "Michel Salgado",
+       "Salgado"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Santiago Solari",
+      "accept": [
+       "Santiago Solari",
+       "Solari"
+      ]
+     },
+     {
+      "name": "Zinedine Zidane",
+      "accept": [
+       "Zinedine Zidane",
+       "Zidane",
+       "Zizou"
+      ]
+     },
+     {
+      "name": "Claude Makélélé",
+      "accept": [
+       "Claude Makélélé",
+       "Claude Makelele",
+       "Makelele",
+       "Makélélé"
+      ]
+     },
+     {
+      "name": "Luís Figo",
+      "accept": [
+       "Luís Figo",
+       "Luis Figo",
+       "Figo"
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Raúl",
+      "accept": [
+       "Raúl",
+       "Raul",
+       "Raúl González"
+      ]
+     },
+     {
+      "name": "Fernando Morientes",
+      "accept": [
+       "Fernando Morientes",
+       "Morientes"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "transfers": [
+  {
+   "playerId": "alan-shearer",
+   "from": "Blackburn Rovers",
+   "to": "Newcastle United",
+   "year": 1996,
+   "fee": 15,
+   "cur": "£"
+  },
+  {
+   "playerId": "paul-gascoigne",
+   "from": "Tottenham Hotspur",
+   "to": "Lazio",
+   "year": 1992,
+   "fee": 5.5,
+   "cur": "£"
+  },
+  {
+   "playerId": "roberto-baggio",
+   "from": "Fiorentina",
+   "to": "Juventus",
+   "year": 1990,
+   "fee": 8,
+   "cur": "£"
+  },
+  {
+   "playerId": "christian-vieri",
+   "from": "Lazio",
+   "to": "Inter Milan",
+   "year": 1999,
+   "fee": 32,
+   "cur": "£"
+  },
+  {
+   "playerId": "andy-cole",
+   "from": "Newcastle United",
+   "to": "Manchester United",
+   "year": 1995,
+   "fee": 7,
+   "cur": "£"
+  },
+  {
+   "playerId": "dimitar-berbatov",
+   "from": "Tottenham Hotspur",
+   "to": "Manchester United",
+   "year": 2008,
+   "fee": 30.75,
+   "cur": "£"
+  },
+  {
+   "playerId": "josko-gvardiol",
+   "from": "RB Leipzig",
+   "to": "Manchester City",
+   "year": 2023,
+   "fee": 77.6,
+   "cur": "£"
+  },
+  {
+   "playerId": "kai-havertz",
+   "from": "Chelsea",
+   "to": "Arsenal",
+   "year": 2023,
+   "fee": 65,
+   "cur": "£"
+  },
+  {
+   "playerId": "mason-mount",
+   "from": "Chelsea",
+   "to": "Manchester United",
+   "year": 2023,
+   "fee": 55,
+   "cur": "£"
+  },
+  {
+   "playerId": "bruno-fernandes",
+   "from": "Sporting CP",
+   "to": "Manchester United",
+   "year": 2020,
+   "fee": 47,
+   "cur": "£"
+  },
+  {
+   "playerId": "raphinha",
+   "from": "Leeds United",
+   "to": "Barcelona",
+   "year": 2022,
+   "fee": 55,
+   "cur": "£"
+  },
+  {
+   "playerId": "darwin-nunez",
+   "from": "Benfica",
+   "to": "Liverpool",
+   "year": 2022,
+   "fee": 64,
+   "cur": "£"
+  },
+  {
+   "playerId": "luis-diaz",
+   "from": "Porto",
+   "to": "Liverpool",
+   "year": 2022,
+   "fee": 37.5,
+   "cur": "£"
+  }
+ ]
 }

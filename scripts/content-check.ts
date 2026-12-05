@@ -38,6 +38,10 @@ else {
     for (const c of p.careerClubs) if (!(c in CLUB_LEAGUE)) problems.push(`${p.id}: unknown club "${c}" (add it under "clubs")`);
     if (!PLAYER_BY_ID[p.id]) problems.push(`${p.id}: was not added`);
   }
+  for (const key of ['lineups', 'transfers'] as const) {
+    const n = Array.isArray(raw[key]) ? raw[key].length : 0;
+    if (n !== (clean[key]?.length ?? 0)) problems.push(`${n - (clean[key]?.length ?? 0)} of the ${key} have a bad shape (check every field)`);
+  }
   const days = Object.keys(raw.daily ?? {});
   if (days.length !== Object.keys(clean.daily ?? {}).length) problems.push('a daily entry has a bad date or shape');
   for (const [day, s] of Object.entries(SCHEDULED_DAYS)) {
@@ -57,6 +61,7 @@ if (problems.length) {
   console.error(`✗ content.json has ${problems.length} problem(s):\n  ${problems.join('\n  ')}`);
   process.exit(1);
 }
-console.log(`✓ content.json rev ${clean!.rev}: ${clean!.players?.length ?? 0} players, ${Object.keys(clean!.daily ?? {}).length} scheduled days`);
+console.log(`✓ content.json rev ${clean!.rev}: ${clean!.players?.length ?? 0} players, ${clean!.lineups?.length ?? 0} line-ups, ${clean!.transfers?.length ?? 0} transfers, ${Object.keys(clean!.daily ?? {}).length} scheduled days`);
 // The full suite, on the merged data.
 await import('./test-engine');
+await import('./test-v16');

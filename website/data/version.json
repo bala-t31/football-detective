@@ -1,11 +1,11 @@
 {
-  "latest": "1.6.1",
+  "latest": "1.7",
   "notes": [
-    "Share images now fit long Higher or Lower runs",
-    "Four new modes: Guess the XI, Higher or Lower, Emoji Clue and Transfer Fee",
-    "Streak freezes: earn one every 7 days",
-    "Challenge a friend to beat your score on the same player",
-    "Match-day themed daily players"
+    "Back up your progress and restore it on a new phone",
+    "Share your player card: rank, XP and best streak",
+    "22 famous line-ups in Guess the XI",
+    "52 more players and 13 more transfer fees",
+    "A quick tutorial for new players"
   ],
   "url": "https://github.com/bala-t31/football-detective/releases/latest/download/football-detective.apk"
 }
